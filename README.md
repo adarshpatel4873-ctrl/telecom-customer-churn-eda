@@ -34,6 +34,13 @@ An interactive **Streamlit** dashboard built to explore and visualize customer a
 5. **Categorical Countplot Matrix:** Dynamically select from **17 categorical columns** (`gender`, `SeniorCitizen`, `Partner`, `Dependents`, `PhoneService`, `MultipleLines`, `InternetService`, `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV`, `StreamingMovies`, `Contract`, `PaperlessBilling`, `PaymentMethod`, and `SeniorCitizenType`) rendered in a 3-column subplot grid with `hue="Churn"`[cite: 1, 4, 5].
 
 ---
+## 🚀 Live Dashboard
+
+Explore the interactive Telecom Customer Churn Analysis Dashboard:
+
+👉 **[Click here to view the Live Streamlit App](https://telecom-customer-churn-eda-khlv4vrtmluhjt2aom89ih.streamlit.app/)**
+
+
 
 ## 🗂️ Repository Structure
 
