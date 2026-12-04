@@ -115,7 +115,7 @@ for idx in range(len(cat_cols), len(axes)):
 plt.tight_layout()
 plt.show()
 
-!pip install -q streamlit seaborn matplotlib pandas numpy
+
 !wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O cloudflared
 !chmod +x cloudflared
 
